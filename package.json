@@ -80,12 +80,6 @@
   },
   "peerDependencies": {
     "@formatjs/intl": "^6.2.0",
-    "react-intl": "^12.2.0",
     "zod": "^4.0.0"
-  },
-  "peerDependenciesMeta": {
-    "react-intl": {
-      "optional": true
-    }
   }
 }

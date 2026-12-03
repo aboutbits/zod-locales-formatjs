@@ -135,6 +135,6 @@ export const errorMessages = defineMessages({
   },
   // The `satisfies` check only exists to use the `TypedMessageDescriptor` import.
   // With `moduleResolution: bundler`, the generated `.d.ts` would otherwise refer to the type through `react-intl`,
-  // which re-exports it. `react-intl` is an optional peer dependency, so the types of this package would break for
+  // which re-exports it. `react-intl` is not a dependency of this package, so the types would break for
   // anyone who does not install it. When the import is in scope, TypeScript uses it instead.
 }) satisfies Record<string, TypedMessageDescriptor>
