@@ -4,7 +4,7 @@ export default defineConfig({
   entry: ['src/index.ts', 'src/react-intl.ts'],
   format: 'esm',
   platform: 'neutral',
-  target: 'es2022',
+  target: 'es2025',
   dts: true,
   tsconfig: 'tsconfig.json',
 })
